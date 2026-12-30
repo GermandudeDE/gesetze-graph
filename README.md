@@ -4,6 +4,9 @@ German Criminal Code (StGB) and Narcotics Act (BtMG) as a queryable graph — 71
 
 Text: amtliche XML-Exporte von gesetze-im-internet.de (StGB `BJNR001270871`, BtMG `BJNR106810981`, builddate `20261221`) — 600 §§, 74 Gliederungsebenen, 10 weggefallene Bereiche, Anlagen I–III, 29 zitierte Fremdgesetze (StPO, OWiG, JGG, AO …).
 
+<img width="836" height="851" alt="image" src="https://github.com/user-attachments/assets/d908906c-f9c7-483a-8460-ee85f68a9052" />
+
+
 ## Nodes
 
 | id | node |
@@ -43,3 +46,6 @@ python "<graphify>\scripts\graphify_build.py" build . --semantic graphify-out/se
 ```
 
 1131 citation groups parsed, 7 unresolved and dropped. Node-system details: docstring of `tools/build_gesetze_graph.py`.
+
+-
+You are free to use this however you like, nothing in this repo is new code. 
