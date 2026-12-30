@@ -1,0 +1,2 @@
+# The builder and the raw XML are not part of the corpus the graph is built from.
+tools/

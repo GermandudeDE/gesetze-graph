@@ -1,0 +1,20 @@
+{
+  "README.md": {
+    "mtime": 1798624522.7451165,
+    "seen": 1798624524.6114893,
+    "ast_hash": "b67da7738f6d99343a03409908c73732",
+    "semantic_hash": "b67da7738f6d99343a03409908c73732"
+  },
+  "btmg.md": {
+    "mtime": 1798624522.6646154,
+    "seen": 1798624524.611494,
+    "ast_hash": "983beb2ae28d3ec0321f4e804c0a769c",
+    "semantic_hash": "983beb2ae28d3ec0321f4e804c0a769c"
+  },
+  "stgb.md": {
+    "mtime": 1798624522.6626127,
+    "seen": 1798624524.6114967,
+    "ast_hash": "5bc654a01fa8638d325cf9e739ecfcc8",
+    "semantic_hash": "5bc654a01fa8638d325cf9e739ecfcc8"
+  }
+}
